@@ -1,0 +1,33 @@
+{
+  "Goa, India": {
+    "points_of_interest": [
+      {"name": "Baga Beach", "tags": ["beaches", "nightlife"]},
+      {"name": "Anjuna Flea Market", "tags": ["shopping", "nightlife"]},
+      {"name": "Fort Aguada", "tags": ["history", "sightseeing"]},
+      {"name": "Candolim Water Sports", "tags": ["adventure", "beaches"]},
+      {"name": "Britto's Beach Shack", "tags": ["seafood", "food"]},
+      {"name": "Chapora Fort", "tags": ["history", "sightseeing"]},
+      {"name": "Dudhsagar Falls", "tags": ["nature", "adventure"]},
+      {"name": "Basilica of Bom Jesus", "tags": ["history", "culture"]}
+    ]
+  },
+  "Manali, India": {
+    "points_of_interest": [
+      {"name": "Solang Valley", "tags": ["adventure", "nature"]},
+      {"name": "Old Manali Cafes", "tags": ["food", "nightlife"]},
+      {"name": "Hadimba Temple", "tags": ["culture", "history"]},
+      {"name": "Rohtang Pass", "tags": ["nature", "adventure"]},
+      {"name": "Mall Road", "tags": ["shopping"]},
+      {"name": "Vashisht Hot Springs", "tags": ["relaxation", "nature"]}
+    ]
+  },
+  "Kyoto, Japan": {
+    "points_of_interest": [
+      {"name": "Fushimi Inari Shrine", "tags": ["culture", "history"]},
+      {"name": "Arashiyama Bamboo Grove", "tags": ["nature", "sightseeing"]},
+      {"name": "Kinkaku-ji (Golden Pavilion)", "tags": ["culture", "history"]},
+      {"name": "Nishiki Market", "tags": ["food", "shopping"]},
+      {"name": "Gion District", "tags": ["culture", "nightlife"]}
+    ]
+  }
+}
